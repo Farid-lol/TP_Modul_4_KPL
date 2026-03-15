@@ -10,6 +10,8 @@ namespace TP_Modul_4
             String kodePos = KodePos.GetKodePos(search);
 
             Console.WriteLine(kodePos);
+
+            DoorMachine.OpenSasemi();
         }
     }
   
